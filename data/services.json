@@ -1,0 +1,66 @@
+[
+  {
+    "id": "svc1",
+    "name": "Appian",
+    "jiraProject": "APPIAN",
+    "description": "Descripcion del servicio 1",
+    "color": "#003087",
+    "status": "active",
+    "lead": "",
+    "client": "",
+    "createdAt": "2025-01-01T00:00:00.000Z",
+    "vacationIssueKey": "APPIAN-2",
+    "excelServiceId": 280
+  },
+  {
+    "id": "svc2",
+    "name": "ServiceNow",
+    "jiraProject": "SERVICENOW",
+    "description": "Descripcion del servicio 2",
+    "color": "#00a3e0",
+    "status": "active",
+    "lead": "",
+    "client": "",
+    "createdAt": "2025-01-01T00:00:00.000Z",
+    "vacationIssueKey": "SERVICENOW-2",
+    "excelServiceId": 632
+  },
+  {
+    "id": "svc3",
+    "name": "OutSystems",
+    "jiraProject": "OUTSYST",
+    "description": "Descripcion del servicio 3",
+    "color": "#00875a",
+    "status": "active",
+    "lead": "",
+    "client": "",
+    "createdAt": "2025-01-01T00:00:00.000Z",
+    "vacationIssueKey": "OUTSYST-27",
+    "excelServiceId": 166
+  },
+  {
+    "id": "svc4",
+    "name": "IA",
+    "jiraProject": "IAOPT",
+    "description": "Descripcion del servicio 4",
+    "color": "#ff7043",
+    "status": "active",
+    "lead": "",
+    "client": "",
+    "createdAt": "2025-01-01T00:00:00.000Z",
+    "vacationIssueKey": "IAOPT-2",
+    "excelServiceId": 1724
+  },
+  {
+    "id": "svc5",
+    "name": "Shori",
+    "jiraProject": "",
+    "description": "Descripcion del servicio 5",
+    "color": "#7b1fa2",
+    "status": "active",
+    "lead": "",
+    "client": "",
+    "createdAt": "2025-01-01T00:00:00.000Z",
+    "excelServiceId": 607
+  }
+]

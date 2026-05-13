@@ -1,0 +1,11 @@
+{
+  "jira": {
+    "baseUrl": "https://umane.emeal.nttdata.com/jiraito",
+    "username": "usr_lowcode",
+    "token": "TFbHvwSgJGocr1AknY1bcy75YFX3sLKwmBn0WO",
+    "authType": "basic"
+  },
+  "port": 3000,
+  "appName": "Delivery Manager",
+  "excelPath": "C:\\Users\\edu_8\\Downloads\\Personas_export_1778707563532.xlsx"
+}

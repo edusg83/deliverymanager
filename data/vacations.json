@@ -1,0 +1,35 @@
+[
+  {
+    "id": "v1",
+    "personId": "p1",
+    "personName": "Ana Garcia",
+    "startDate": "2025-05-19",
+    "endDate": "2025-05-23",
+    "type": "Vacaciones",
+    "status": "Aprobado",
+    "notes": "",
+    "createdAt": "2025-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "v2",
+    "personId": "p3",
+    "personName": "Maria Martinez",
+    "startDate": "2025-05-26",
+    "endDate": "2025-05-30",
+    "type": "Vacaciones",
+    "status": "Aprobado",
+    "notes": "",
+    "createdAt": "2025-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "v3",
+    "personId": "p5",
+    "personName": "Laura Fernandez",
+    "startDate": "2025-06-09",
+    "endDate": "2025-06-20",
+    "type": "Vacaciones",
+    "status": "Aprobado",
+    "notes": "Vacaciones de verano",
+    "createdAt": "2025-01-01T00:00:00.000Z"
+  }
+]

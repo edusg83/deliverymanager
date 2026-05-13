@@ -1,0 +1,41 @@
+[
+  {
+    "id": "r1",
+    "serviceId": "svc1",
+    "title": "Dependencia tecnica con proveedor externo",
+    "description": "El servicio depende de una API de terceros sin SLA garantizado",
+    "probability": "Media",
+    "impact": "Alto",
+    "status": "Abierto",
+    "owner": "Ana Garcia",
+    "mitigation": "Implementar circuit breaker y cache local",
+    "dueDate": "2025-06-30",
+    "createdAt": "2025-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "r2",
+    "serviceId": "svc2",
+    "title": "Rotacion de personal clave",
+    "description": "Riesgo de perdida de conocimiento por salida del Tech Lead",
+    "probability": "Baja",
+    "impact": "Critico",
+    "status": "Mitigado",
+    "owner": "Maria Martinez",
+    "mitigation": "Plan de sucesion y documentacion tecnica",
+    "dueDate": "2025-07-31",
+    "createdAt": "2025-01-01T00:00:00.000Z"
+  },
+  {
+    "id": "r3",
+    "serviceId": "svc3",
+    "title": "Deuda tecnica acumulada",
+    "description": "El codigo legacy impide la velocidad de entrega",
+    "probability": "Alta",
+    "impact": "Medio",
+    "status": "Abierto",
+    "owner": "Laura Fernandez",
+    "mitigation": "Sprint de refactorizacion mensual",
+    "dueDate": "2025-08-31",
+    "createdAt": "2025-01-01T00:00:00.000Z"
+  }
+]
